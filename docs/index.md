@@ -1,5 +1,8 @@
 # EU Certification Fixer
 
+!!! warning "Replaced by MetaMender"
+    [MetaMender](https://github.com/Rouzax/script.metamender) replaces this add-on. MetaMender fills in age ratings for the same nine countries plus Australia, and also keeps plots, titles, scores and art up to date. EU Certification Fixer gets no new features. Switching takes a few minutes and keeps the ratings the fixer wrote: [Coming from EU Certification Fixer](https://rouzax.github.io/script.metamender/docs/coming-from-eu-cert-fixer/).
+
 Automatically fill in missing age certifications for movies and TV shows in your Kodi library.
 
 ## The problem this solves
